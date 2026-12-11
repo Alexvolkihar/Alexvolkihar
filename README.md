@@ -11,9 +11,12 @@ Full-stack developer based in France. I build web apps and developer tools, most
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**Portfolio**](https://github.com/Alexvolkihar/PortfolioAlexvolkihar) | My personal portfolio website. | HTML, CSS |
+| [**alexvolkihar.ovh**](https://alexvolkihar.ovh) | My website: projects, blog posts in French, English and Japanese. | Vue, Vite |
+| **Kitsugi** · [write-up](https://alexvolkihar.ovh/posts/kitsugi) | A personal Japanese learning app: spaced repetition, kanji, grammar, reading and games. | Vue, NestJS, PostgreSQL |
 | [**Mochikao**](https://github.com/Alexvolkihar/mochikao) · [demo](https://mochikao.alexvolkihar.ovh) | Deterministic SVG avatars: any string becomes a cute, unique character. Ships for React, Vue, Svelte, Solid and as a web component. | TypeScript, SVG |
+| [**Dandan**](https://github.com/Alexvolkihar/dandan) · [demo](https://dandan.alexvolkihar.ovh) | A Japanese font whose furigana fade as you learn. | OpenType |
 | [**Tsuta**](https://github.com/Alexvolkihar/Tsuta) | Native macOS Git client: commit graph, line-by-line staging, conflict resolution, interactive rebase, GitHub/GitLab reviews. | Swift, SwiftUI |
+| [**Peel**](https://github.com/Alexvolkihar/peel) | Background removal that runs locally in the browser, no account. | Vue |
 | [**Slides**](https://github.com/Alexvolkihar/slides) · [live](https://slides-seven-eta.vercel.app) | Presentation decks built with Slidev. | Vue, Slidev |
 
 ## 🧰 Tech stack
